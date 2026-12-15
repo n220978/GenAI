@@ -6,3 +6,4 @@ tensorboard
 matplotlib
 streamlit
 scikeras
+starlette==1.3.1
